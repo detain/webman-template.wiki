@@ -3,7 +3,7 @@ Welcome to the webman wiki!
 This is webman with the following changes:
 
 * added webman/console
-
+* added yzh52521/webman-lock
 
 
 # webman/console docs
@@ -137,3 +137,35 @@ The result is similar to the following:
 -----------------------------------------------------------------------------------------------------------------------
 
 [symfony/console docs](http://www.symfonychina.com/doc/current/components/console.html)
+
+
+# yzh52521/webman-lock docs
+
+[use](https://www.workerman.net/plugin/56#%E4%BD%BF%E7%94%A8)
+-------------------------------------------------------------
+
+```
+<?php
+
+namespace app\controller;
+
+use yzh52521\WebmanLock\Locker;
+
+class Cash {
+    public function changeCash()
+    {
+        $lock = Locker::lock($key);
+        if (!$lock->acquire()) {
+            throw new \Exception('操作太频繁，请稍后再试');
+        }
+        try {
+            // 修改用户金额
+        } finally {
+            $lock->release();
+        }
+        return 'ok';
+    }
+}
+```
+
+More operation reference: [symfony/lock ](https://symfony.com/doc/current/components/lock.html)documentation
