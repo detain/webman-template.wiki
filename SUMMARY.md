@@ -71,6 +71,16 @@
   - [Dependency Injection](di.md)
   - [AOP](aop.md)
 
+- Unlinked
+  - [casbin](casbin.md)
+  - [pay](components/pay.md)
+  - [others](db/others.md)
+  - [event](event.md)
+  - [Home](Home.md)
+  - [push](plugin/push.md)
+  - [require](require.md)
+  - [what-can-do](what-can-do.md)
+
 - Other
   - [Security](others/security.md)
   - [Custom Scripts](others/scripts.md)
@@ -88,7 +98,3 @@
 - Upgrade
   - [1.4](upgrade/1-4.md)
 - [Acknowledgements](thanks.md)
-
-
-
-
